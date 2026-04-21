@@ -1,0 +1,206 @@
+{
+  "users": {
+    "1581239501": {
+      "userId": 1581239501,
+      "username": null,
+      "firstSeen": 1774360645146,
+      "questionStats": {
+        "1": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715316
+        },
+        "2": {
+          "correct": 1,
+          "wrong": 0,
+          "lastAttempt": 1774440715318
+        },
+        "3": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715319
+        },
+        "4": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715321
+        },
+        "5": {
+          "correct": 1,
+          "wrong": 0,
+          "lastAttempt": 1774440715322
+        },
+        "6": {
+          "correct": 1,
+          "wrong": 0,
+          "lastAttempt": 1774440715324
+        },
+        "7": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715325
+        },
+        "8": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715326
+        },
+        "9": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715327
+        },
+        "10": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715328
+        },
+        "11": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715329
+        },
+        "12": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715330
+        },
+        "13": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715331
+        },
+        "14": {
+          "correct": 1,
+          "wrong": 0,
+          "lastAttempt": 1774440715333
+        },
+        "15": {
+          "correct": 1,
+          "wrong": 0,
+          "lastAttempt": 1774440715334
+        },
+        "16": {
+          "correct": 1,
+          "wrong": 0,
+          "lastAttempt": 1774440715335
+        },
+        "17": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715336
+        },
+        "18": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715337
+        },
+        "19": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715338
+        },
+        "20": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774440715339
+        },
+        "21": {
+          "correct": 1,
+          "wrong": 0,
+          "lastAttempt": 1774361805023
+        },
+        "23": {
+          "correct": 1,
+          "wrong": 0,
+          "lastAttempt": 1774361805024
+        },
+        "25": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774361805026
+        },
+        "27": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774361805027
+        },
+        "29": {
+          "correct": 0,
+          "wrong": 1,
+          "lastAttempt": 1774361805036
+        }
+      },
+      "groupStats": {
+        "1": {
+          "correct": 6,
+          "total": 20
+        },
+        "2": {
+          "correct": 2,
+          "total": 5
+        }
+      },
+      "sessions": [],
+      "totalCorrect": 8,
+      "totalAttempts": 25
+    }
+  },
+  "sessions": {
+    "1581239501": {
+      "questionIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "current": 5,
+      "answers": [
+        {
+          "qId": 1,
+          "chosen": 0,
+          "correct": false
+        },
+        {
+          "qId": 2,
+          "chosen": 1,
+          "correct": true
+        },
+        {
+          "qId": 3,
+          "chosen": 1,
+          "correct": true
+        },
+        {
+          "qId": 4,
+          "chosen": 1,
+          "correct": true
+        },
+        {
+          "qId": 5,
+          "chosen": 0,
+          "correct": false
+        }
+      ],
+      "startTime": 1774937419449,
+      "group": 1,
+      "totalQuestions": 20
+    }
+  }
+}
